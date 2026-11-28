@@ -117,5 +117,23 @@ export const tilPosts: TILPost[] = [
         tags: ['Rust', 'Tokio', 'Async', 'Future'],
         slug: "rust-future-tokio",
         contentPath: "/content/til/rust-future-tokio.md"
-    }            
+    },
+    {
+        id: "13",
+        title: "LLM API 호출이 간헐적으로 끊길 때: TLS 키 교환 그룹을 P-256으로 고정하기",
+        subtitle: "X25519 계열 핸드셰이크를 통과시키지 못하는 네트워크 경로 트러블슈팅",
+        date: "2026-11-28T12:00:00",
+        tags: ['TLS', 'OpenSSL', 'Network', 'Troubleshooting', 'Python'],
+        slug: "tls-handshake-p256",
+        contentPath: "/content/til/tls-handshake-p256.md"
+    },
+    {
+        id: "14",
+        title: "모델이 tool call마다 처음부터 다시 생각하던 이유",
+        subtitle: "langchain-openai 스트리밍에서 encrypted reasoning이 빠지던 버그와 에이전트 지연 분석",
+        date: "2026-11-28T13:00:00",
+        tags: ['LangChain', 'LangGraph', 'LLM', 'Agent', 'Troubleshooting'],
+        slug: "langchain-openai-encrypted-reasoning",
+        contentPath: "/content/til/langchain-openai-encrypted-reasoning.md"
+    }
 ];
