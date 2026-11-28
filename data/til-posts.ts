@@ -135,5 +135,14 @@ export const tilPosts: TILPost[] = [
         tags: ['LangChain', 'LangGraph', 'LLM', 'Agent', 'Troubleshooting'],
         slug: "langchain-openai-encrypted-reasoning",
         contentPath: "/content/til/langchain-openai-encrypted-reasoning.md"
+    },
+    {
+        id: "15",
+        title: "성능 하네스 만들기: 1.7초 목록 쿼리를 50ms로, 그리고 풀링 다시 정리",
+        subtitle: "쿼리 병목 추적부터 스레드 풀·커넥션 풀 상한 규칙까지",
+        date: "2026-11-28T14:00:00",
+        tags: ['Performance', 'MSSQL', 'SQL', 'FastAPI', 'ConnectionPool', 'ThreadPool'],
+        slug: "performance-harness-query-and-pooling",
+        contentPath: "/content/til/performance-harness-query-and-pooling.md"
     }
 ];
