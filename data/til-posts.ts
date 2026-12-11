@@ -144,5 +144,14 @@ export const tilPosts: TILPost[] = [
         tags: ['Performance', 'MSSQL', 'SQL', 'FastAPI', 'ConnectionPool', 'ThreadPool'],
         slug: "performance-harness-query-and-pooling",
         contentPath: "/content/til/performance-harness-query-and-pooling.md"
+    },
+    {
+        id: "16",
+        title: "에이전트 응답 줄이기 — 조회 병렬화부터 투기적 실행까지",
+        subtitle: "429.1초에서 179.3초로 줄인 과정과 미리 생성의 적중·대기 시간",
+        date: "2026-12-11T22:34:26",
+        tags: ['LLM', 'Agent', 'LLMCompiler', 'Performance'],
+        slug: "agent-speculative-execution",
+        contentPath: "/content/til/agent-speculative-execution.md"
     }
 ];
